@@ -1,0 +1,72 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+DEVICE_PATH := device/xiaomi/alioth_mainline
+
+# Bringup flags
+TARGET_INITIAL_BRINGUP := true
+TARGET_HAS_VIBRATOR := false
+TARGET_SUPPORTS_SUSPEND ?= false
+
+# SoC
+TARGET_QCOM_SOC := sm8250-ac
+
+# Inherit from mainline/qcom-common
+$(call inherit-product, device/mainline/qcom-common/mainline_qcom-common.mk)
+
+# AAPT
+PRODUCT_AAPT_CONFIG := normal
+PRODUCT_AAPT_PREF_CONFIG := xxhdpi
+
+# Audio
+TARGET_AUDIO_MAINLINE_UCM_PROFILES := sm8250
+
+# Boot animation
+TARGET_SCREEN_WIDTH := 1080
+TARGET_SCREEN_HEIGHT := 2400
+TARGET_BOOTANIMATION_HALF_RES := true
+
+# Dalvik heap
+$(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
+
+# Dynamic partitions
+PRODUCT_USE_DYNAMIC_PARTITIONS := true
+
+# Images
+PRODUCT_BUILD_BOOT_IMAGE := true
+PRODUCT_BUILD_VENDOR_BOOT_IMAGE := true
+
+# Init
+PRODUCT_PACKAGES += \
+    fstab.alioth \
+    fstab.alioth.vendor_ramdisk \
+    init.alioth.rc \
+    init.recovery.alioth.rc \
+    ueventd.alioth.rc \
+    use_memfd.rc
+
+# Kernel
+PRODUCT_COPY_FILES += \
+    $(DEVICE_PATH)/modprobe/modules.blocklist:$(TARGET_COPY_OUT_VENDOR_DLKM)/lib/modules/modules.blocklist
+
+PRODUCT_PACKAGES += \
+    modules.load.normal
+
+PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
+
+# Permissions
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.touchscreen.multitouch.jazzhand.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/android.hardware.touchscreen.multitouch.jazzhand.xml
+
+# Shipping API level
+TARGET_FOLLOWS_LATEST_SHIPPING_API_LEVEL := true
+
+# Soong namespaces
+PRODUCT_SOONG_NAMESPACES += \
+    $(DEVICE_PATH) \
+    kernel/mainline/configs
+
+# VINTF
+TARGET_FOLLOWS_LATEST_VINTF_TARGET_LEVEL := true

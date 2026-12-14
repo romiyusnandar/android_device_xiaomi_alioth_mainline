@@ -1,0 +1,32 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# Logical partitions (Virtual A/B)
+system /system ext4 noatime,ro wait,slotselect,logical,first_stage_mount
+system_ext /system_ext ext4 noatime,ro wait,slotselect,logical,first_stage_mount
+product /product ext4 noatime,ro wait,slotselect,logical,first_stage_mount
+vendor /vendor ext4 noatime,ro wait,slotselect,logical,first_stage_mount
+odm /odm ext4 noatime,ro wait,slotselect,logical,first_stage_mount
+system_dlkm /system_dlkm ext4 noatime,ro wait,slotselect,logical,first_stage_mount
+vendor_dlkm /vendor_dlkm ext4 noatime,ro wait,slotselect,logical,first_stage_mount
+
+# Metadata
+/dev/block/by-name/metadata /metadata ext4 nodev,noatime,nosuid,discard wait,check,formattable,first_stage_mount
+
+# Userdata (encryption disabled during initial bringup)
+/dev/block/by-name/userdata /data f2fs nodev,noatime,nosuid,discard,reserve_root=32768 latemount,wait,check,quota,formattable
+/dev/block/by-name/userdata /data ext4 nodev,noatime,nosuid,discard latemount,wait,check,quota,formattable
+
+# DSP & Firmware
+/dev/block/by-name/dsp /vendor/dsp ext4 ro,nosuid,nodev,barrier=1 wait,slotselect
+/dev/block/by-name/modem /vendor/firmware_mnt vfat ro,shortname=lower,uid=1000,gid=1000,dmask=227,fmask=337,context=u:object_r:firmware_mnt_file:s0 wait,slotselect
+/dev/block/by-name/bluetooth /vendor/bt_firmware vfat ro,shortname=lower,uid=1002,gid=3002,dmask=227,fmask=337,context=u:object_r:firmware_mnt_file:s0 wait,slotselect
+
+# Persist & Misc
+/dev/block/by-name/persist /mnt/vendor/persist ext4 noatime,nosuid,nodev,barrier=1 wait,check
+/dev/block/by-name/misc /misc emmc defaults defaults
+
+# USB OTG
+/devices/platform/soc@0/a6f8800.usb/*/usb* auto auto defaults voldmanaged=usb:auto,noemulatedsd
