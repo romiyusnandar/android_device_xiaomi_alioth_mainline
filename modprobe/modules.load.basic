@@ -4,3 +4,4 @@ qcom-rng.ko
 qcom-wdt.ko
 panel-samsung-ams667xx01.ko
 msm.ko
+ft8756.ko
