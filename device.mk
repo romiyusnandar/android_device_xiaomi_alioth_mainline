@@ -5,6 +5,9 @@
 
 DEVICE_PATH := device/xiaomi/alioth_mainline
 
+# A/B (must be set before inheriting mainline/qcom-common so A/B OTA & Boot HAL are enabled)
+AB_OTA_UPDATER := true
+
 # Bringup flags
 TARGET_INITIAL_BRINGUP := true
 TARGET_HAS_VIBRATOR := false
