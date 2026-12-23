@@ -61,7 +61,8 @@ TARGET_USERIMAGES_USE_EXT4 := true
 # Kernel
 BOARD_KERNEL_IMAGE_NAME := Image
 TARGET_KERNEL_SOURCE := kernel/mainline/sm8250-mainline
-TARGET_DTB_LIST_WILDCARD := qcom/sm8250-xiaomi-alioth.dtb
+TARGET_KERNEL_DTB := qcom/sm8250-xiaomi-alioth.dtb
+TARGET_DTB_LIST_WILDCARD := sm8250-xiaomi-alioth.dtb
 
 TARGET_KERNEL_CONFIG := \
     defconfig
@@ -82,6 +83,12 @@ BOARD_VENDOR_KERNEL_MODULES_LOAD := \
     $(strip $(shell cat $(DEVICE_PATH)/modprobe/modules.load.basic))
 
 BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := \
+    $(strip $(shell cat $(DEVICE_PATH)/modprobe/modules.load.basic))
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := \
+    $(strip $(shell cat $(DEVICE_PATH)/modprobe/modules.load.basic))
+BOOT_KERNEL_MODULES := \
+    $(strip $(shell cat $(DEVICE_PATH)/modprobe/modules.load.basic))
+RECOVERY_KERNEL_MODULES := \
     $(strip $(shell cat $(DEVICE_PATH)/modprobe/modules.load.basic))
 
 TARGET_AUTO_COLLECT_KERNEL_MODULE_DEPS := true
