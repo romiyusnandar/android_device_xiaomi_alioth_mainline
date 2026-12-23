@@ -13,6 +13,10 @@ TARGET_INITIAL_BRINGUP := true
 TARGET_HAS_VIBRATOR := false
 TARGET_SUPPORTS_SUSPEND ?= false
 
+# Graphics (Adreno A650 hardware acceleration via Mesa Freedreno/Turnip)
+TARGET_GRAPHICS := mesa
+TARGET_GRAPHICS_COMPOSER_HAL := drm_hwcomposer
+
 # SoC
 TARGET_QCOM_SOC := sm8250-ac
 
@@ -37,6 +41,12 @@ $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 # Dynamic partitions & Virtual A/B
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/launch_with_vendor_ramdisk.mk)
+
+# Firmware (Adreno A650 GPU from vendor/xiaomi/sm8250-common)
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/sm8250-common/proprietary/vendor/firmware/a650_gmu.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/qcom/a650_gmu.bin \
+    vendor/xiaomi/sm8250-common/proprietary/vendor/firmware/a650_sqe.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/qcom/a650_sqe.fw \
+    vendor/xiaomi/sm8250-common/proprietary/vendor/firmware/a650_zap.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/qcom/sm8250/a650_zap.mbn
 
 # Images
 PRODUCT_BUILD_BOOT_IMAGE := true
