@@ -4,3 +4,11 @@
 #
 
 import /init.recovery.mainline.qcom.rc
+
+on early-fs
+    setprop sys.usb.controller a600000.usb
+    setprop sys.usb.configfs 1
+
+on boot
+    setprop sys.usb.config none
+    setprop sys.usb.config adb
