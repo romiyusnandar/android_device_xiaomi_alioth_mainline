@@ -17,6 +17,9 @@ TARGET_SUPPORTS_SUSPEND ?= false
 TARGET_GRAPHICS := mesa
 TARGET_GRAPHICS_COMPOSER_HAL := drm_hwcomposer
 
+# Health (real PM8150B charger + QCOM FG + DS28E16 battery in 7.4-rc3 kernel)
+TARGET_HEALTH_HAL := default-aidl
+
 # SoC
 TARGET_QCOM_SOC := sm8250-ac
 
@@ -46,7 +49,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/launch_with_ven
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/firmware/qcom/a650_gmu.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/qcom/a650_gmu.bin \
     $(DEVICE_PATH)/firmware/qcom/a650_sqe.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/qcom/a650_sqe.fw \
-    vendor/xiaomi/sm8250-common/proprietary/vendor/firmware/a650_zap.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/qcom/sm8250/a650_zap.mbn
+    vendor/xiaomi/sm8250-common/proprietary/vendor/firmware/a650_zap.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/qcom/sm8250/xiaomi/alioth/a650_zap.mbn
 
 # Images
 PRODUCT_BUILD_BOOT_IMAGE := true

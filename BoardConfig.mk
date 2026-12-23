@@ -70,7 +70,9 @@ TARGET_KERNEL_DTB := qcom/sm8250-xiaomi-alioth.dtb
 TARGET_DTB_LIST_WILDCARD := qcom/sm8250-xiaomi-alioth
 
 TARGET_KERNEL_CONFIG := \
-    defconfig
+    defconfig \
+    sm8250.config \
+    alioth-android.config
 
 TARGET_KERNEL_CONFIG_EXT := \
     kernel/mainline/configs/fragments/android-base-pre/common.config \
