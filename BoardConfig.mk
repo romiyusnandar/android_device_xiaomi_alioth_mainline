@@ -37,12 +37,17 @@ BOARD_KERNEL_CMDLINE := \
     $(MAINLINE_QCOM_SOC_ANDROIDBOOT_PARAMS) \
     $(MAINLINE_QCOM_KERNEL_PARAMS) \
     androidboot.hardware=alioth \
+    androidboot.usbcontroller=a600000.usb \
     androidboot.verifiedbootstate=orange \
     androidboot.selinux=permissive \
     audit=0 \
+    clk_ignore_unused \
+    pd_ignore_unused \
+    video=efifb:off \
     mem_sleep_default=s2idle \
     fw_devlink.sync_state=timeout \
-    console=tty0
+    console=tty0 \
+    fbcon=font:TER16x32
 
 # Bootloader
 BOARD_BOOT_HEADER_VERSION := 3
@@ -59,7 +64,7 @@ TARGET_USERIMAGES_USE_F2FS := true
 TARGET_USERIMAGES_USE_EXT4 := true
 
 # Kernel
-BOARD_KERNEL_IMAGE_NAME := Image
+BOARD_KERNEL_IMAGE_NAME := Image.gz
 TARGET_KERNEL_SOURCE := kernel/mainline/sm8250-mainline
 TARGET_KERNEL_DTB := qcom/sm8250-xiaomi-alioth.dtb
 TARGET_DTB_LIST_WILDCARD := sm8250-xiaomi-alioth.dtb
