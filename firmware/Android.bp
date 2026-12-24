@@ -206,3 +206,185 @@ phony {
         "symlink_firmware_alioth_venus.b04",
     ],
 }
+
+install_symlink {
+    name: "symlink_firmware_alioth_slpi.mbn",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/slpi.mbn",
+    symlink_target: "/vendor/firmware_mnt/image/slpi.mdt",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_slpi.b00",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/slpi.b00",
+    symlink_target: "/vendor/firmware_mnt/image/slpi.b00",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_slpi.b01",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/slpi.b01",
+    symlink_target: "/vendor/firmware_mnt/image/slpi.b01",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_slpi.b02",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/slpi.b02",
+    symlink_target: "/vendor/firmware_mnt/image/slpi.b02",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_slpi.b03",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/slpi.b03",
+    symlink_target: "/vendor/firmware_mnt/image/slpi.b03",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_slpi.b04",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/slpi.b04",
+    symlink_target: "/vendor/firmware_mnt/image/slpi.b04",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_slpi.b05",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/slpi.b05",
+    symlink_target: "/vendor/firmware_mnt/image/slpi.b05",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_slpi.b06",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/slpi.b06",
+    symlink_target: "/vendor/firmware_mnt/image/slpi.b06",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_slpi.b07",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/slpi.b07",
+    symlink_target: "/vendor/firmware_mnt/image/slpi.b07",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_slpi.b08",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/slpi.b08",
+    symlink_target: "/vendor/firmware_mnt/image/slpi.b08",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_slpi.b09",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/slpi.b09",
+    symlink_target: "/vendor/firmware_mnt/image/slpi.b09",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_slpi.b10",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/slpi.b10",
+    symlink_target: "/vendor/firmware_mnt/image/slpi.b10",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_slpi.b11",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/slpi.b11",
+    symlink_target: "/vendor/firmware_mnt/image/slpi.b11",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_slpi.b12",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/slpi.b12",
+    symlink_target: "/vendor/firmware_mnt/image/slpi.b12",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_slpi.b13",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/slpi.b13",
+    symlink_target: "/vendor/firmware_mnt/image/slpi.b13",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_slpi.b14",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/slpi.b14",
+    symlink_target: "/vendor/firmware_mnt/image/slpi.b14",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_slpi.b15",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/slpi.b15",
+    symlink_target: "/vendor/firmware_mnt/image/slpi.b15",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_slpi.b16",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/slpi.b16",
+    symlink_target: "/vendor/firmware_mnt/image/slpi.b16",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_slpi.b17",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/slpi.b17",
+    symlink_target: "/vendor/firmware_mnt/image/slpi.b17",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_slpi.b18",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/slpi.b18",
+    symlink_target: "/vendor/firmware_mnt/image/slpi.b18",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_slpi.b19",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/slpi.b19",
+    symlink_target: "/vendor/firmware_mnt/image/slpi.b19",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_slpi.b20",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/slpi.b20",
+    symlink_target: "/vendor/firmware_mnt/image/slpi.b20",
+}
+
+phony {
+    name: "all_symlink_firmware_alioth_slpi",
+    required: [
+        "symlink_firmware_alioth_slpi.mbn",
+        "symlink_firmware_alioth_slpi.b00",
+        "symlink_firmware_alioth_slpi.b01",
+        "symlink_firmware_alioth_slpi.b02",
+        "symlink_firmware_alioth_slpi.b03",
+        "symlink_firmware_alioth_slpi.b04",
+        "symlink_firmware_alioth_slpi.b05",
+        "symlink_firmware_alioth_slpi.b06",
+        "symlink_firmware_alioth_slpi.b07",
+        "symlink_firmware_alioth_slpi.b08",
+        "symlink_firmware_alioth_slpi.b09",
+        "symlink_firmware_alioth_slpi.b10",
+        "symlink_firmware_alioth_slpi.b11",
+        "symlink_firmware_alioth_slpi.b12",
+        "symlink_firmware_alioth_slpi.b13",
+        "symlink_firmware_alioth_slpi.b14",
+        "symlink_firmware_alioth_slpi.b15",
+        "symlink_firmware_alioth_slpi.b16",
+        "symlink_firmware_alioth_slpi.b17",
+        "symlink_firmware_alioth_slpi.b18",
+        "symlink_firmware_alioth_slpi.b19",
+        "symlink_firmware_alioth_slpi.b20",
+    ],
+}
