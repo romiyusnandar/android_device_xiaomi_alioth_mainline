@@ -1,3 +1,6 @@
+# Graphics (disable UBWC in minigbm on SM8250 to prevent screenshot/transition stripes)
+vendor.minigbm.avoid_ubwc=true
+
 # Remoteproc
 vendor.remoteproc.adsp.firmware=adsp.mdt
 vendor.remoteproc.cdsp.firmware=cdsp.mdt
