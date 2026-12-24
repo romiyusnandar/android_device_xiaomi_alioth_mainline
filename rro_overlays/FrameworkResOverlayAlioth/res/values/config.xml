@@ -11,6 +11,7 @@
     <bool name="config_automatic_brightness_available">true</bool>
 
     <!-- Allow up to 120 Hz peak refresh rate on POCO F3 Samsung AMOLED -->
+    <integer name="config_defaultRefreshRate">0</integer>
     <integer name="config_defaultPeakRefreshRate">120</integer>
 
     <!-- AMOLED burn-in protection and Always-on Display -->

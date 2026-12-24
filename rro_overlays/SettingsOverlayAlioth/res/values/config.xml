@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Show Smooth Display (peak refresh rate) and minimum refresh rate in Display settings -->
-    <bool name="config_show_smooth_display">true</bool>
+    <!-- Show minimum and maximum (peak) refresh rate pickers in Display settings -->
     <bool name="config_show_min_refresh_rate_switch">true</bool>
+    <bool name="config_show_peak_refresh_rate_switch">true</bool>
 </resources>
