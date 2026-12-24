@@ -32,6 +32,10 @@ PRODUCT_AAPT_PREF_CONFIG := xxhdpi
 
 # Audio
 TARGET_AUDIO_MAINLINE_UCM_PROFILES := sm8250
+PRODUCT_COPY_FILES += \
+    $(DEVICE_PATH)/audio/ucm2/conf.d/sm8250/xiaomi-alioth.conf:$(TARGET_COPY_OUT_VENDOR)/etc/alsa/ucm2/conf.d/sm8250/xiaomi-alioth.conf \
+    $(DEVICE_PATH)/audio/ucm2/Xiaomi/Alioth/Alioth.conf:$(TARGET_COPY_OUT_VENDOR)/etc/alsa/ucm2/Xiaomi/Alioth/Alioth.conf \
+    $(DEVICE_PATH)/audio/ucm2/Xiaomi/Alioth/HiFi.conf:$(TARGET_COPY_OUT_VENDOR)/etc/alsa/ucm2/Xiaomi/Alioth/HiFi.conf
 
 # Boot animation
 TARGET_SCREEN_WIDTH := 1080
