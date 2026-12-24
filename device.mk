@@ -21,6 +21,9 @@ TARGET_GRAPHICS_COMPOSER_HAL := drm_hwcomposer
 # Health (real PM8150B charger + QCOM FG + DS28E16 battery in 7.4-rc3 kernel)
 TARGET_HEALTH_HAL := default-aidl
 
+# Media (Qualcomm Venus hardware video codec via v4l2_codec2)
+TARGET_MEDIA_C2_HAL := v4l2_codec2
+
 # Radio (SDX55M 5G modem via ModemManager + mm-radio AIDL HAL)
 TARGET_RADIO_HAL := mm-radio
 PRODUCT_VENDOR_PROPERTIES += \
@@ -67,7 +70,10 @@ PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/firmware/qca/htnv20.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/qca/htnv20.bin
 
 PRODUCT_PACKAGES += \
-    all_symlink_firmware_alioth_sdx55m
+    all_symlink_firmware_alioth_sdx55m \
+    all_symlink_firmware_alioth_venus \
+    FrameworkResOverlayAlioth \
+    SystemUIOverlayAlioth
 
 # Images
 PRODUCT_BUILD_BOOT_IMAGE := true

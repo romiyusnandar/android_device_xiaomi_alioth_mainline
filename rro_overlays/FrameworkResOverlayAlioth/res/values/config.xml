@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Enable software navigation bar and gesture navigation settings -->
+    <bool name="config_showNavigationBar">true</bool>
+
+    <!-- Allow up to 120 Hz peak refresh rate on POCO F3 Samsung AMOLED -->
+    <integer name="config_defaultPeakRefreshRate">120</integer>
+
+    <!-- AMOLED burn-in protection and Always-on Display -->
+    <bool name="config_enableBurnInProtection">true</bool>
+    <bool name="config_dozeAlwaysOnDisplayAvailable">true</bool>
+    <bool name="config_dozeAlwaysOnEnabled">false</bool>
+    <bool name="config_powerDecoupleInteractiveModeFromDisplay">true</bool>
+
+    <!-- POCO F3 (alioth) top-center front camera punch-hole cutout -->
+    <string translatable="false" name="config_mainBuiltInDisplayCutout">
+        M 514,52
+        a 20,20 0 1 0 52,0
+        a 20,20 0 1 0 -52,0
+        Z
+        @left
+    </string>
+    <string translatable="false" name="config_mainBuiltInDisplayCutoutRectApproximation">
+        M 493.5,0
+        h 95
+        v 95
+        h -95
+        Z
+        @left
+    </string>
+    <bool name="config_fillMainBuiltInDisplayCutout">true</bool>
+</resources>

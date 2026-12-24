@@ -152,3 +152,57 @@ phony {
         "symlink_firmware_alioth_modem_pr",
     ],
 }
+
+install_symlink {
+    name: "symlink_firmware_alioth_venus.mbn",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/venus.mbn",
+    symlink_target: "/vendor/firmware_mnt/image/venus.mdt",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_venus.b00",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/venus.b00",
+    symlink_target: "/vendor/firmware_mnt/image/venus.b00",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_venus.b01",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/venus.b01",
+    symlink_target: "/vendor/firmware_mnt/image/venus.b01",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_venus.b02",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/venus.b02",
+    symlink_target: "/vendor/firmware_mnt/image/venus.b02",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_venus.b03",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/venus.b03",
+    symlink_target: "/vendor/firmware_mnt/image/venus.b03",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_venus.b04",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/venus.b04",
+    symlink_target: "/vendor/firmware_mnt/image/venus.b04",
+}
+
+phony {
+    name: "all_symlink_firmware_alioth_venus",
+    required: [
+        "symlink_firmware_alioth_venus.mbn",
+        "symlink_firmware_alioth_venus.b00",
+        "symlink_firmware_alioth_venus.b01",
+        "symlink_firmware_alioth_venus.b02",
+        "symlink_firmware_alioth_venus.b03",
+        "symlink_firmware_alioth_venus.b04",
+    ],
+}
