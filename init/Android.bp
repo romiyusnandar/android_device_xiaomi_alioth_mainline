@@ -22,3 +22,9 @@ prebuilt_etc {
     src: "ueventd.alioth.rc",
     vendor: true,
 }
+
+sh_binary {
+    name: "init.alioth.sdx55m.sh",
+    src: "init.alioth.sdx55m.sh",
+    vendor: true,
+}

@@ -28,21 +28,21 @@ install_symlink {
     name: "symlink_firmware_alioth_sdx55m_efs1.bin",
     vendor: true,
     installed_location: "firmware/qcom/sdx55m/efs1.bin",
-    symlink_target: "/vendor/firmware_mnt/image/sdx55m/efs1.bin",
+    symlink_target: "/data/vendor/sdx55m/efs1.bin",
 }
 
 install_symlink {
     name: "symlink_firmware_alioth_sdx55m_efs2.bin",
     vendor: true,
     installed_location: "firmware/qcom/sdx55m/efs2.bin",
-    symlink_target: "/vendor/firmware_mnt/image/sdx55m/efs2.bin",
+    symlink_target: "/data/vendor/sdx55m/efs2.bin",
 }
 
 install_symlink {
     name: "symlink_firmware_alioth_sdx55m_efs3.bin",
     vendor: true,
     installed_location: "firmware/qcom/sdx55m/efs3.bin",
-    symlink_target: "/vendor/firmware_mnt/image/sdx55m/efs3.bin",
+    symlink_target: "/data/vendor/sdx55m/efs3.bin",
 }
 
 install_symlink {
@@ -77,7 +77,7 @@ install_symlink {
     name: "symlink_firmware_alioth_sdx55m_mdmddr.mbn",
     vendor: true,
     installed_location: "firmware/qcom/sdx55m/mdmddr.mbn",
-    symlink_target: "/vendor/firmware_mnt/image/sdx55m/mdmddr.mbn",
+    symlink_target: "/data/vendor/sdx55m/mdmddr.mbn",
 }
 
 install_symlink {
@@ -122,6 +122,13 @@ install_symlink {
     symlink_target: "/vendor/firmware_mnt/image/sdx55m/sec.elf",
 }
 
+install_symlink {
+    name: "symlink_firmware_alioth_modem_pr",
+    vendor: true,
+    installed_location: "firmware/modem_pr",
+    symlink_target: "/vendor/firmware_mnt/image/modem_pr",
+}
+
 phony {
     name: "all_symlink_firmware_alioth_sdx55m",
     required: [
@@ -142,5 +149,6 @@ phony {
         "symlink_firmware_alioth_sdx55m_apdp.mbn",
         "symlink_firmware_alioth_sdx55m_devcfg.mbn",
         "symlink_firmware_alioth_sdx55m_sec.elf",
+        "symlink_firmware_alioth_modem_pr",
     ],
 }

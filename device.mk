@@ -76,6 +76,7 @@ PRODUCT_PACKAGES += \
     fstab.alioth \
     fstab.alioth.vendor_ramdisk \
     init.alioth.rc \
+    init.alioth.sdx55m.sh \
     init.recovery.alioth.rc \
     ueventd.alioth.rc \
     use_memfd.rc

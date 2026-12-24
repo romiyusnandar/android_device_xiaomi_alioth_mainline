@@ -1,1 +1,2 @@
-# Blocklist modules that interfere with early bringup if needed
+# Blocklist modules that must not auto-load before /vendor/firmware_mnt & /data are ready
+blocklist mhi_pci_generic
