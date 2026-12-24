@@ -29,6 +29,11 @@ TARGET_RADIO_HAL := mm-radio
 PRODUCT_VENDOR_PROPERTIES += \
     ro.telephony.default_network=26,26
 
+# Sensors (SLPI / SDSP via hexagonrpcd-sdsp + libssc mainline sensors HAL)
+TARGET_SENSORS_HAL := mainline
+PRODUCT_VENDOR_PROPERTIES += \
+    vendor.remoteproc.slpi.firmware=slpi.mdt
+
 # SoC
 TARGET_QCOM_SOC := sm8250-ac
 

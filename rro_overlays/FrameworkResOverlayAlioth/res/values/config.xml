@@ -7,6 +7,9 @@
     <!-- Enable software navigation bar and gesture navigation settings -->
     <bool name="config_showNavigationBar">true</bool>
 
+    <!-- Enable automatic brightness via SLPI light sensor -->
+    <bool name="config_automatic_brightness_available">true</bool>
+
     <!-- Allow up to 120 Hz peak refresh rate on POCO F3 Samsung AMOLED -->
     <integer name="config_defaultPeakRefreshRate">120</integer>
 
