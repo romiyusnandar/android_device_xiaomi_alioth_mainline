@@ -23,6 +23,8 @@ TARGET_HEALTH_HAL := default-aidl
 
 # Radio (SDX55M 5G modem via ModemManager + mm-radio AIDL HAL)
 TARGET_RADIO_HAL := mm-radio
+PRODUCT_VENDOR_PROPERTIES += \
+    ro.telephony.default_network=26,26
 
 # SoC
 TARGET_QCOM_SOC := sm8250-ac
