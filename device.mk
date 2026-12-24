@@ -77,9 +77,11 @@ PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/firmware/qca/htnv20.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/qca/htnv20.bin
 
 PRODUCT_PACKAGES += \
+    all_symlink_firmware_alioth_fpc \
     all_symlink_firmware_alioth_sdx55m \
     all_symlink_firmware_alioth_slpi \
     all_symlink_firmware_alioth_venus \
+    android.hardware.biometrics.fingerprint-service.alioth \
     FrameworkResOverlayAlioth \
     SettingsOverlayAlioth \
     SystemUIOverlayAlioth
@@ -109,6 +111,7 @@ PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
 
 # Permissions
 PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.fingerprint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.fingerprint.xml \
     frameworks/native/data/etc/android.hardware.touchscreen.multitouch.jazzhand.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/android.hardware.touchscreen.multitouch.jazzhand.xml
 
 # Shipping API level

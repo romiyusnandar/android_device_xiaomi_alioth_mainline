@@ -22,6 +22,7 @@ service vendor.alioth-sdx55m-init /vendor/bin/init.alioth.sdx55m.sh
     disabled
 
 on post-fs-data
+    mkdir /data/vendor/fpc 0700 system system
     mkdir /data/vendor/sdx55m 0755 root root
     start vendor.alioth-sdx55m-init
 

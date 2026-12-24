@@ -388,3 +388,137 @@ phony {
         "symlink_firmware_alioth_slpi.b20",
     ],
 }
+
+install_symlink {
+    name: "symlink_firmware_alioth_cmnlib64.mdt",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/cmnlib64.mdt",
+    symlink_target: "/vendor/firmware_mnt/image/cmnlib64.mdt",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_cmnlib64.b00",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/cmnlib64.b00",
+    symlink_target: "/vendor/firmware_mnt/image/cmnlib64.b00",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_cmnlib64.b01",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/cmnlib64.b01",
+    symlink_target: "/vendor/firmware_mnt/image/cmnlib64.b01",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_cmnlib64.b02",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/cmnlib64.b02",
+    symlink_target: "/vendor/firmware_mnt/image/cmnlib64.b02",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_cmnlib64.b03",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/cmnlib64.b03",
+    symlink_target: "/vendor/firmware_mnt/image/cmnlib64.b03",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_cmnlib64.b04",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/cmnlib64.b04",
+    symlink_target: "/vendor/firmware_mnt/image/cmnlib64.b04",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_cmnlib64.b05",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/cmnlib64.b05",
+    symlink_target: "/vendor/firmware_mnt/image/cmnlib64.b05",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_fpcali.mdt",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/fpcali.mdt",
+    symlink_target: "/vendor/firmware_mnt/image/fpcali.mdt",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_fpcali.b00",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/fpcali.b00",
+    symlink_target: "/vendor/firmware_mnt/image/fpcali.b00",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_fpcali.b01",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/fpcali.b01",
+    symlink_target: "/vendor/firmware_mnt/image/fpcali.b01",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_fpcali.b02",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/fpcali.b02",
+    symlink_target: "/vendor/firmware_mnt/image/fpcali.b02",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_fpcali.b03",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/fpcali.b03",
+    symlink_target: "/vendor/firmware_mnt/image/fpcali.b03",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_fpcali.b04",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/fpcali.b04",
+    symlink_target: "/vendor/firmware_mnt/image/fpcali.b04",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_fpcali.b05",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/fpcali.b05",
+    symlink_target: "/vendor/firmware_mnt/image/fpcali.b05",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_fpcali.b06",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/fpcali.b06",
+    symlink_target: "/vendor/firmware_mnt/image/fpcali.b06",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_fpcali.b07",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/fpcali.b07",
+    symlink_target: "/vendor/firmware_mnt/image/fpcali.b07",
+}
+
+phony {
+    name: "all_symlink_firmware_alioth_fpc",
+    required: [
+        "symlink_firmware_alioth_cmnlib64.mdt",
+        "symlink_firmware_alioth_cmnlib64.b00",
+        "symlink_firmware_alioth_cmnlib64.b01",
+        "symlink_firmware_alioth_cmnlib64.b02",
+        "symlink_firmware_alioth_cmnlib64.b03",
+        "symlink_firmware_alioth_cmnlib64.b04",
+        "symlink_firmware_alioth_cmnlib64.b05",
+        "symlink_firmware_alioth_fpcali.mdt",
+        "symlink_firmware_alioth_fpcali.b00",
+        "symlink_firmware_alioth_fpcali.b01",
+        "symlink_firmware_alioth_fpcali.b02",
+        "symlink_firmware_alioth_fpcali.b03",
+        "symlink_firmware_alioth_fpcali.b04",
+        "symlink_firmware_alioth_fpcali.b05",
+        "symlink_firmware_alioth_fpcali.b06",
+        "symlink_firmware_alioth_fpcali.b07",
+    ],
+}

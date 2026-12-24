@@ -5,3 +5,6 @@
 
 firmware_directories /vendor/firmware_mnt/image/ /vendor/bt_firmware/image/ /odm/firmware/
 modalias_handling enabled
+
+# FPC1540 QSEE TrustZone fingerprint sensor
+/dev/fpc_tee              0660   system     system
