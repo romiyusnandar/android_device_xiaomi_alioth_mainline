@@ -73,6 +73,7 @@ PRODUCT_PACKAGES += \
     all_symlink_firmware_alioth_sdx55m \
     all_symlink_firmware_alioth_venus \
     FrameworkResOverlayAlioth \
+    SettingsOverlayAlioth \
     SystemUIOverlayAlioth
 
 # Images
