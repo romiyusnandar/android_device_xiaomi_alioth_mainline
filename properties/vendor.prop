@@ -1,3 +1,7 @@
 # Remoteproc
 vendor.remoteproc.adsp.firmware=adsp.mdt
 vendor.remoteproc.cdsp.firmware=cdsp.mdt
+
+# Sensors (prevent libssc blocking boot until SLPI sns_registry initializes)
+vendor.sensors.backends=iio
+vendor.sensors.wait_for_sensors=0
