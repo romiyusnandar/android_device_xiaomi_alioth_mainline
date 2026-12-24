@@ -1,0 +1,146 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+install_symlink {
+    name: "symlink_firmware_alioth_sdx55m_sbl1.mbn",
+    vendor: true,
+    installed_location: "firmware/qcom/sdx55m/sbl1.mbn",
+    symlink_target: "/vendor/firmware_mnt/image/sdx55m/sbl1.mbn",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_sdx55m_apps.mbn",
+    vendor: true,
+    installed_location: "firmware/qcom/sdx55m/apps.mbn",
+    symlink_target: "/vendor/firmware_mnt/image/sdx55m/apps.mbn",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_sdx55m_qdsp6sw.mbn",
+    vendor: true,
+    installed_location: "firmware/qcom/sdx55m/qdsp6sw.mbn",
+    symlink_target: "/vendor/firmware_mnt/image/sdx55m/qdsp6sw.mbn",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_sdx55m_efs1.bin",
+    vendor: true,
+    installed_location: "firmware/qcom/sdx55m/efs1.bin",
+    symlink_target: "/vendor/firmware_mnt/image/sdx55m/efs1.bin",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_sdx55m_efs2.bin",
+    vendor: true,
+    installed_location: "firmware/qcom/sdx55m/efs2.bin",
+    symlink_target: "/vendor/firmware_mnt/image/sdx55m/efs2.bin",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_sdx55m_efs3.bin",
+    vendor: true,
+    installed_location: "firmware/qcom/sdx55m/efs3.bin",
+    symlink_target: "/vendor/firmware_mnt/image/sdx55m/efs3.bin",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_sdx55m_aop.mbn",
+    vendor: true,
+    installed_location: "firmware/qcom/sdx55m/aop.mbn",
+    symlink_target: "/vendor/firmware_mnt/image/sdx55m/aop.mbn",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_sdx55m_tz.mbn",
+    vendor: true,
+    installed_location: "firmware/qcom/sdx55m/tz.mbn",
+    symlink_target: "/vendor/firmware_mnt/image/sdx55m/tz.mbn",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_sdx55m_acdb.mbn",
+    vendor: true,
+    installed_location: "firmware/qcom/sdx55m/acdb.mbn",
+    symlink_target: "/vendor/firmware_mnt/image/sdx55m/acdb.mbn",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_sdx55m_hyp.mbn",
+    vendor: true,
+    installed_location: "firmware/qcom/sdx55m/hyp.mbn",
+    symlink_target: "/vendor/firmware_mnt/image/sdx55m/hyp.mbn",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_sdx55m_mdmddr.mbn",
+    vendor: true,
+    installed_location: "firmware/qcom/sdx55m/mdmddr.mbn",
+    symlink_target: "/vendor/firmware_mnt/image/sdx55m/mdmddr.mbn",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_sdx55m_multi_image_qti.mbn",
+    vendor: true,
+    installed_location: "firmware/qcom/sdx55m/multi_image_qti.mbn",
+    symlink_target: "/vendor/firmware_mnt/image/sdx55m/multi_image_qti.mbn",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_sdx55m_multi_image.mbn",
+    vendor: true,
+    installed_location: "firmware/qcom/sdx55m/multi_image.mbn",
+    symlink_target: "/vendor/firmware_mnt/image/sdx55m/multi_image.mbn",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_sdx55m_xbl_config.elf",
+    vendor: true,
+    installed_location: "firmware/qcom/sdx55m/xbl_config.elf",
+    symlink_target: "/vendor/firmware_mnt/image/sdx55m/xbl_cfg.elf",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_sdx55m_apdp.mbn",
+    vendor: true,
+    installed_location: "firmware/qcom/sdx55m/apdp.mbn",
+    symlink_target: "/vendor/firmware_mnt/image/sdx55m/apdp.mbn",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_sdx55m_devcfg.mbn",
+    vendor: true,
+    installed_location: "firmware/qcom/sdx55m/devcfg.mbn",
+    symlink_target: "/vendor/firmware_mnt/image/sdx55m/devcfg.mbn",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_sdx55m_sec.elf",
+    vendor: true,
+    installed_location: "firmware/qcom/sdx55m/sec.elf",
+    symlink_target: "/vendor/firmware_mnt/image/sdx55m/sec.elf",
+}
+
+phony {
+    name: "all_symlink_firmware_alioth_sdx55m",
+    required: [
+        "symlink_firmware_alioth_sdx55m_sbl1.mbn",
+        "symlink_firmware_alioth_sdx55m_apps.mbn",
+        "symlink_firmware_alioth_sdx55m_qdsp6sw.mbn",
+        "symlink_firmware_alioth_sdx55m_efs1.bin",
+        "symlink_firmware_alioth_sdx55m_efs2.bin",
+        "symlink_firmware_alioth_sdx55m_efs3.bin",
+        "symlink_firmware_alioth_sdx55m_aop.mbn",
+        "symlink_firmware_alioth_sdx55m_tz.mbn",
+        "symlink_firmware_alioth_sdx55m_acdb.mbn",
+        "symlink_firmware_alioth_sdx55m_hyp.mbn",
+        "symlink_firmware_alioth_sdx55m_mdmddr.mbn",
+        "symlink_firmware_alioth_sdx55m_multi_image_qti.mbn",
+        "symlink_firmware_alioth_sdx55m_multi_image.mbn",
+        "symlink_firmware_alioth_sdx55m_xbl_config.elf",
+        "symlink_firmware_alioth_sdx55m_apdp.mbn",
+        "symlink_firmware_alioth_sdx55m_devcfg.mbn",
+        "symlink_firmware_alioth_sdx55m_sec.elf",
+    ],
+}
