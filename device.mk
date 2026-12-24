@@ -10,7 +10,7 @@ AB_OTA_UPDATER := true
 
 # Bringup flags
 TARGET_INITIAL_BRINGUP := true
-TARGET_HAS_VIBRATOR := false
+TARGET_HAS_VIBRATOR := true
 TARGET_SUPPORTS_SUSPEND ?= false
 
 # Graphics (Adreno A650 hardware acceleration via Mesa Freedreno/Turnip)
@@ -45,11 +45,16 @@ $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/launch_with_vendor_ramdisk.mk)
 
-# Firmware (Adreno A650 GPU: upstream linux-firmware SQE v274/GMU + Xiaomi-signed ZAP)
+# Firmware (Adreno A650 GPU + QCA6390 Wi-Fi/BT from upstream linux-firmware + Xiaomi-signed ZAP)
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/firmware/qcom/a650_gmu.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/qcom/a650_gmu.bin \
     $(DEVICE_PATH)/firmware/qcom/a650_sqe.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/qcom/a650_sqe.fw \
-    vendor/xiaomi/sm8250-common/proprietary/vendor/firmware/a650_zap.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/qcom/sm8250/xiaomi/alioth/a650_zap.mbn
+    vendor/xiaomi/sm8250-common/proprietary/vendor/firmware/a650_zap.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/qcom/sm8250/xiaomi/alioth/a650_zap.mbn \
+    $(DEVICE_PATH)/firmware/ath11k/QCA6390/hw2.0/amss.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ath11k/QCA6390/hw2.0/amss.bin \
+    $(DEVICE_PATH)/firmware/ath11k/QCA6390/hw2.0/m3.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ath11k/QCA6390/hw2.0/m3.bin \
+    $(DEVICE_PATH)/firmware/ath11k/QCA6390/hw2.0/board-2.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ath11k/QCA6390/hw2.0/board-2.bin \
+    $(DEVICE_PATH)/firmware/qca/htbtfw20.tlv:$(TARGET_COPY_OUT_VENDOR)/firmware/qca/htbtfw20.tlv \
+    $(DEVICE_PATH)/firmware/qca/htnv20.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/qca/htnv20.bin
 
 # Images
 PRODUCT_BUILD_BOOT_IMAGE := true
