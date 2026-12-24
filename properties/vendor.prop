@@ -1,4 +1,3 @@
 # Remoteproc
 vendor.remoteproc.adsp.firmware=adsp.mdt
 vendor.remoteproc.cdsp.firmware=cdsp.mdt
-vendor.remoteproc.slpi.firmware=slpi.mdt
