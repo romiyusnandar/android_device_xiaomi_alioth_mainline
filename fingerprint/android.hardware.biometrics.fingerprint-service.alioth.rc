@@ -2,3 +2,4 @@ service vendor.fingerprint-alioth /vendor/bin/hw/android.hardware.biometrics.fin
     class late_start
     user system
     group system input
+    seclabel u:r:hal_fingerprint_default:s0
