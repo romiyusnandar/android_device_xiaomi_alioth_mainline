@@ -255,15 +255,18 @@ void Session::runEnroll() {
         if (enrolSt == FPC_ERROR_NONE) {
             uint32_t taFingerId = 0;
             std::vector<uint8_t> db;
-            if (mDevice->endEnrol(&taFingerId) && mDevice->exportDatabase(&db) &&
-                saveFingerDb(newId, db)) {
+            bool ended = mDevice->endEnrol(&taFingerId);
+            bool exported = ended && mDevice->exportDatabase(&db);
+            bool saved = exported && saveFingerDb(newId, db);
+            if (saved) {
                 ALOGI("Enrollment succeeded: id=%d (taId=%u, db=%zu bytes)", newId, taFingerId,
                       db.size());
                 mCb->onAcquired(AcquiredInfo::GOOD, 0);
                 mCb->onEnrollmentProgress(newId, 0);
                 completed = true;
             } else {
-                ALOGE("Failed to save enrolled template");
+                ALOGE("Failed to save enrolled template (ended=%d exported=%d saved=%d dbSize=%zu)",
+                      ended, exported, saved, db.size());
                 mCb->onError(Error::UNABLE_TO_PROCESS, 0);
             }
             break;

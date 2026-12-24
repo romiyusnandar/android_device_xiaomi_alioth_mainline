@@ -66,6 +66,7 @@ class FpcTeeDevice {
     bool transferDatabase(bool isImport, uint8_t* data, uint32_t bytes);
 
     int mFd = -1;
+    bool mBioInitialized = false;
     std::mutex mLock;
 };
 

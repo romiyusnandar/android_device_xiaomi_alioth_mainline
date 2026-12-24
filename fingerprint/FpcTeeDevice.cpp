@@ -72,6 +72,7 @@ void FpcTeeDevice::closeDevice() {
         ::close(mFd);
         mFd = -1;
     }
+    mBioInitialized = false;
 }
 
 bool FpcTeeDevice::power(bool on) {
@@ -192,8 +193,16 @@ bool FpcTeeDevice::sensorRelease() {
 }
 
 bool FpcTeeDevice::bioInit() {
+    if (mBioInitialized) return true;
     int32_t st = -1;
-    return exchange(FPC_TEE_GROUP_BIO, 0, nullptr, 0, nullptr, 0, &st) && st == 0;
+    if (!exchange(FPC_TEE_GROUP_BIO, 0, nullptr, 0, nullptr, 0, &st)) {
+        return false;
+    }
+    if (st != 0) {
+        ALOGW("bioInit returned st=%d (0x%x); continuing as initialized", st, st);
+    }
+    mBioInitialized = true;
+    return true;
 }
 
 bool FpcTeeDevice::loadEmptyDatabase() {
@@ -284,6 +293,7 @@ bool FpcTeeDevice::endEnrol(uint32_t* fingerId) {
     uint32_t id = 0;
     int32_t st = -1;
     if (!exchange(FPC_TEE_GROUP_BIO, 3, nullptr, 0, &id, sizeof(id), &st) || st != 0) {
+        ALOGE("endEnrol failed: st=%d (0x%x) id=%u", st, st, id);
         return false;
     }
     if (fingerId) *fingerId = id;
@@ -337,9 +347,11 @@ bool FpcTeeDevice::transferDatabase(bool isImport, uint8_t* data, uint32_t bytes
             ok = false;
             break;
         }
-        if (static_cast<uint32_t>(remaining) != bytes - offset - chunk) {
-            ALOGE("DB transfer mismatch: remaining=%d expected=%u", remaining,
-                  bytes - offset - chunk);
+        uint32_t expectedRem = bytes - offset - chunk;
+        if (remaining < 0 ||
+            (remaining != 0 && static_cast<uint32_t>(remaining) != expectedRem)) {
+            ALOGE("DB transfer error: status=%d expectedRem=%u (offset=%u chunk=%u total=%u)",
+                  remaining, expectedRem, offset, chunk, bytes);
             ok = false;
             break;
         }
