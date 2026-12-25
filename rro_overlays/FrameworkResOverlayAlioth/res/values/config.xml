@@ -7,6 +7,9 @@
     <!-- Enable software navigation bar and gesture navigation settings -->
     <bool name="config_showNavigationBar">true</bool>
 
+    <!-- POCO F3 has a side-mounted power button fingerprint sensor -->
+    <bool name="config_is_powerbutton_fps">true</bool>
+
     <!-- Enable automatic brightness via SLPI light sensor -->
     <bool name="config_automatic_brightness_available">true</bool>
 
