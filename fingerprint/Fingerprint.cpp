@@ -36,9 +36,12 @@ ndk::ScopedAStatus Fingerprint::getSensorProps(std::vector<SensorProps>* out) {
         componentInfo,
     };
 
-    // POCO F3 right-side power button fingerprint sensor location (1080x2400)
+    // POCO F3 right-side power button fingerprint sensor location (1080x2400, display local:0)
     std::vector<SensorLocation> locations = {
-        {.sensorLocationX = 1080, .sensorLocationY = 1050, .sensorRadius = 80, .display = ""},
+        {.sensorLocationX = 1080,
+         .sensorLocationY = 965,
+         .sensorRadius = 115,
+         .display = "local:0"},
     };
 
     *out = {{
