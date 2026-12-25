@@ -13,10 +13,9 @@ TARGET_INITIAL_BRINGUP := true
 TARGET_HAS_VIBRATOR := true
 TARGET_SUPPORTS_SUSPEND ?= false
 
-# Graphics (Adreno A650 hardware acceleration via Mesa Freedreno/Turnip + minigbm-upstream gbm_mesa)
+# Graphics (Adreno A650 hardware acceleration via Mesa Freedreno/Turnip + minigbm-upstream)
 TARGET_GRAPHICS := mesa
 TARGET_GRAPHICS_ALLOCATOR_HAL := minigbm-upstream
-TARGET_MINIGBM_PLATFORM := gbm_mesa
 TARGET_GRAPHICS_COMPOSER_HAL := drm_hwcomposer
 
 # Health (real PM8150B charger + QCOM FG + DS28E16 battery in 7.4-rc3 kernel)

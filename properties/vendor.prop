@@ -1,3 +1,8 @@
+# Graphics (avoid UBWC horizontal line artifacts in minigbm-upstream + Mesa on Adreno 650)
+vendor.minigbm.avoid_ubwc=true
+vendor.mesa.fd.mesa.debug=noubwc
+vendor.mesa.tu.debug=noubwc
+
 # Remoteproc
 vendor.remoteproc.adsp.firmware=adsp.mdt
 vendor.remoteproc.cdsp.firmware=cdsp.mdt
