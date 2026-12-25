@@ -83,6 +83,7 @@ PRODUCT_PACKAGES += \
     all_symlink_firmware_alioth_venus \
     android.hardware.biometrics.fingerprint-service.alioth \
     FrameworkResOverlayAlioth \
+    mediaswcodec.policy.vendor.alioth \
     SettingsOverlayAlioth \
     SystemUIOverlayAlioth
 
