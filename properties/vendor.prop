@@ -5,7 +5,6 @@ vendor.hwc.drm.scale_with_gpu=1
 vendor.remoteproc.adsp.firmware=adsp.mdt
 vendor.remoteproc.cdsp.firmware=cdsp.mdt
 
-# Sensors (SLPI via libssc + hexagonrpcd-sdsp)
-vendor.sensors.backends=libssc,iio
-vendor.sensors.wait_for_sensors=1
-vendor.sensors.wait_for_sensors_timeout_ms=15000
+# Sensors (prevent libssc blocking boot until SLPI sns_registry initializes)
+vendor.sensors.backends=iio
+vendor.sensors.wait_for_sensors=0
