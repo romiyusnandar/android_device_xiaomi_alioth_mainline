@@ -39,6 +39,8 @@ class FpcTeeDevice {
     bool sensorInit();
     bool sensorRelease();
     bool bioInit();
+    bool initHardwareAuth();
+    bool authorizeEnrollment();
     bool loadEmptyDatabase();
     bool setGid(uint32_t gid);
     bool setActiveGroup();
@@ -63,10 +65,12 @@ class FpcTeeDevice {
     bool exchange(uint32_t group, uint32_t sub, const void* inPayload, size_t inLen,
                   void* outPayload, size_t outLen, int32_t* taStatus);
     bool sendRaw(void* buf, uint32_t len, int32_t* taStatus);
+    bool sendKmRaw(const void* req, uint32_t reqLen, void* rsp, uint32_t rspLen);
     bool transferDatabase(bool isImport, uint8_t* data, uint32_t bytes);
 
     int mFd = -1;
     bool mBioInitialized = false;
+    bool mHwAuthInitialized = false;
     std::mutex mLock;
 };
 

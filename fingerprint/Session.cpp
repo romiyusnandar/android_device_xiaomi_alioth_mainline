@@ -221,7 +221,8 @@ void Session::runEnroll() {
     }
 
     bool ok = mDevice->setGid(0) && mDevice->loadEmptyDatabase() && mDevice->setActiveGroup() &&
-              mDevice->loadInstanceData() && mDevice->beginEnrol();
+              mDevice->loadInstanceData() && mDevice->authorizeEnrollment() &&
+              mDevice->beginEnrol();
     if (!ok) {
         ALOGE("Failed to start TA enrollment");
         shutdownSensor();
