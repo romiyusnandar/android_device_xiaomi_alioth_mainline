@@ -1,7 +1,3 @@
-# Graphics (avoid GMEM tile-boundary artifacts in Mesa Freedreno/Turnip on Adreno 650)
-vendor.mesa.fd.mesa.debug=sysmem
-vendor.mesa.tu.debug=sysmem
-
 # Remoteproc
 vendor.remoteproc.adsp.firmware=adsp.mdt
 vendor.remoteproc.cdsp.firmware=cdsp.mdt
