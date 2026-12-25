@@ -24,9 +24,6 @@ AB_OTA_PARTITIONS += \
     vendor_boot \
     vendor_dlkm
 
-# Graphics allocator: prevent TARGET_INITIAL_BRINGUP from forcing platform=all (which loads msm before gbm_mesa)
-$(call soong_config_set,minigbm_upstream,platform,none)
-
 # Inherit from mainline/qcom-common
 include device/mainline/qcom-common/BoardConfigMainlineQcomCommon.mk
 
