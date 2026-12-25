@@ -195,6 +195,55 @@ install_symlink {
     symlink_target: "/vendor/firmware_mnt/image/venus.b04",
 }
 
+install_symlink {
+    name: "symlink_firmware_alioth_venus.b05",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/venus.b05",
+    symlink_target: "/vendor/firmware_mnt/image/venus.b05",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_venus.b06",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/venus.b06",
+    symlink_target: "/vendor/firmware_mnt/image/venus.b06",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_venus.b07",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/venus.b07",
+    symlink_target: "/vendor/firmware_mnt/image/venus.b07",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_venus.b08",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/venus.b08",
+    symlink_target: "/vendor/firmware_mnt/image/venus.b08",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_venus.b09",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/venus.b09",
+    symlink_target: "/vendor/firmware_mnt/image/venus.b09",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_venus.b10",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/venus.b10",
+    symlink_target: "/vendor/firmware_mnt/image/venus.b10",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_venus.b19",
+    vendor: true,
+    installed_location: "firmware/qcom/sm8250/xiaomi/alioth/venus.b19",
+    symlink_target: "/vendor/firmware_mnt/image/venus.b19",
+}
+
 phony {
     name: "all_symlink_firmware_alioth_venus",
     required: [
@@ -204,6 +253,13 @@ phony {
         "symlink_firmware_alioth_venus.b02",
         "symlink_firmware_alioth_venus.b03",
         "symlink_firmware_alioth_venus.b04",
+        "symlink_firmware_alioth_venus.b05",
+        "symlink_firmware_alioth_venus.b06",
+        "symlink_firmware_alioth_venus.b07",
+        "symlink_firmware_alioth_venus.b08",
+        "symlink_firmware_alioth_venus.b09",
+        "symlink_firmware_alioth_venus.b10",
+        "symlink_firmware_alioth_venus.b19",
     ],
 }
 
