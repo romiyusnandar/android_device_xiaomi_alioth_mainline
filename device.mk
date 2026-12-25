@@ -13,6 +13,9 @@ TARGET_INITIAL_BRINGUP := true
 TARGET_HAS_VIBRATOR := true
 TARGET_SUPPORTS_SUSPEND ?= false
 
+# Camera (Qualcomm CAMSS + mainline camera provider HAL with software ISP)
+TARGET_CAMERA_PROVIDER_HAL := mainline
+
 # Graphics (Adreno A650 hardware acceleration via Mesa Freedreno/Turnip + gralloc_gbm_mesa)
 TARGET_GRAPHICS := mesa
 TARGET_GRAPHICS_ALLOCATOR_HAL := gralloc_gbm_mesa
@@ -112,6 +115,8 @@ PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
 
 # Permissions
 PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.camera.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.xml \
+    frameworks/native/data/etc/android.hardware.camera.front.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.front.xml \
     frameworks/native/data/etc/android.hardware.fingerprint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.fingerprint.xml \
     frameworks/native/data/etc/android.hardware.touchscreen.multitouch.jazzhand.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/android.hardware.touchscreen.multitouch.jazzhand.xml
 
