@@ -1,3 +1,6 @@
+# Graphics (avoid UBWC horizontal line artifacts in minigbm-upstream on Adreno 650)
+vendor.minigbm.avoid_ubwc=true
+
 # Remoteproc
 vendor.remoteproc.adsp.firmware=adsp.mdt
 vendor.remoteproc.cdsp.firmware=cdsp.mdt
