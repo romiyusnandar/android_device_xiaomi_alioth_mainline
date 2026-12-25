@@ -8,6 +8,8 @@ import /init.recovery.mainline.qcom.rc
 on init
     rm /dev/block/bootdevice
     symlink /dev/block/platform/soc@0/1d84000.ufshc /dev/block/bootdevice
+    mkdir /dev/bsg 0755 root root
+    symlink /dev/ufs-bsg0 /dev/bsg/ufs-bsg0
 
 on early-fs
     setprop sys.usb.controller a600000.usb
