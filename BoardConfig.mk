@@ -68,7 +68,7 @@ BOARD_KERNEL_IMAGE_NAME := Image.gz
 TARGET_KERNEL_SOURCE := kernel/mainline/sm8250-mainline
 TARGET_KERNEL_DTB := qcom/sm8250-xiaomi-alioth.dtb
 TARGET_DTB_LIST_WILDCARD := qcom/sm8250-xiaomi-alioth
-TARGET_KERNEL_ADDITIONAL_FLAGS += KPGZIP=gzip
+TARGET_KERNEL_ADDITIONAL_FLAGS += KGZIP=gzip
 
 TARGET_KERNEL_CONFIG := \
     defconfig \
