@@ -94,11 +94,11 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/sm8250-common/proprietary/vendor/firmware/a650_zap.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/qcom/sm8250/xiaomi/alioth/a650_zap.mbn \
     $(DEVICE_PATH)/firmware/ath11k/QCA6390/hw2.0/amss.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ath11k/QCA6390/hw2.0/amss.bin \
     $(DEVICE_PATH)/firmware/ath11k/QCA6390/hw2.0/m3.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ath11k/QCA6390/hw2.0/m3.bin \
-    $(DEVICE_PATH)/firmware/ath11k/QCA6390/hw2.0/board-2.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ath11k/QCA6390/hw2.0/board-2.bin \
-    $(DEVICE_PATH)/firmware/qca/htbtfw20.tlv:$(TARGET_COPY_OUT_VENDOR)/firmware/qca/htbtfw20.tlv \
-    $(DEVICE_PATH)/firmware/qca/htnv20.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/qca/htnv20.bin
+    $(DEVICE_PATH)/firmware/ath11k/QCA6390/hw2.0/board-2.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ath11k/QCA6390/hw2.0/board-2.bin
 
 PRODUCT_PACKAGES += \
+    alioth_vendor_bt_firmware_mountpoint \
+    all_symlink_firmware_alioth_bt \
     all_symlink_firmware_alioth_fpc \
     all_symlink_firmware_alioth_sdx55m \
     all_symlink_firmware_alioth_slpi \

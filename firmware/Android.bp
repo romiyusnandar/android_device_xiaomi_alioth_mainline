@@ -578,3 +578,26 @@ phony {
         "symlink_firmware_alioth_fpcali.b07",
     ],
 }
+
+// QCA6390 stock Xiaomi Bluetooth firmware & board-calibrated NV (BTCOEX/RF)
+install_symlink {
+    name: "symlink_firmware_alioth_htbtfw20.tlv",
+    vendor: true,
+    installed_location: "firmware/qca/htbtfw20.tlv",
+    symlink_target: "/vendor/bt_firmware/image/htbtfw20.tlv",
+}
+
+install_symlink {
+    name: "symlink_firmware_alioth_htnv20.bin",
+    vendor: true,
+    installed_location: "firmware/qca/htnv20.bin",
+    symlink_target: "/vendor/bt_firmware/image/htnv20.bin",
+}
+
+phony {
+    name: "all_symlink_firmware_alioth_bt",
+    required: [
+        "symlink_firmware_alioth_htbtfw20.tlv",
+        "symlink_firmware_alioth_htnv20.bin",
+    ],
+}
