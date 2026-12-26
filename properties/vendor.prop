@@ -16,3 +16,6 @@ vendor.remoteproc.cdsp.firmware=cdsp.mdt
 vendor.sensors.backends=libssc,iio
 vendor.sensors.wait_for_sensors=5
 vendor.sensors.wait_for_sensors_timeout_ms=30000
+vendor.sensors.composite.light_proximity.enabled=true
+vendor.sensors.composite.light_proximity.near_lux=2.0
+vendor.sensors.composite.light_proximity.far_lux=5.0
