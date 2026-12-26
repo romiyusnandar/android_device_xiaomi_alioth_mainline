@@ -30,13 +30,6 @@ if [ -w /sys/bus/pci/devices/0002:01:00.0/power/control ]; then
 fi
 
 # Load mhi_pci_generic now that /vendor/firmware_mnt, /data/vendor/sdx55m,
-# and tqftpserv (-i 3) are ready.
+# and tqftpserv (-i 3) are ready. mhi_pci_generic is blocklisted from ueventd
+# autoloading, so this is the sole bind and must not unbind mid-Sahara.
 /vendor/bin/modprobe -d /vendor_dlkm/lib/modules mhi_pci_generic 2>/dev/null || true
-
-# If ueventd already bound mhi_pci_generic during early boot (before firmware_mnt
-# was mounted), rebind 0002:01:00.0 so Sahara runs cleanly.
-if [ -e /sys/bus/pci/devices/0002:01:00.0 ] && [ ! -e /sys/bus/mhi/devices/mhi0_IPCR ]; then
-    echo 0002:01:00.0 > /sys/bus/pci/drivers/mhi-pci-generic/unbind 2>/dev/null || true
-    sleep 1
-    echo 0002:01:00.0 > /sys/bus/pci/drivers/mhi-pci-generic/bind 2>/dev/null || true
-fi
