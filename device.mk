@@ -73,7 +73,7 @@ PRODUCT_PACKAGES += \
 
 # Dolby Atmos (prebuilt blobs are 4KB-aligned; device uses 4KB kernel pages)
 PRODUCT_CHECK_PREBUILT_MAX_PAGE_SIZE := false
-$(call inherit-product, hardware/dolby/dolby.mk)
+$(call inherit-product, $(DEVICE_PATH)/audio/dolby.mk)
 
 # Boot animation
 TARGET_SCREEN_WIDTH := 1080
