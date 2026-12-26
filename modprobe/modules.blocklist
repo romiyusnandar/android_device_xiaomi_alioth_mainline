@@ -2,5 +2,8 @@
 # - mhi_pci_generic: must not auto-load before /vendor/firmware_mnt & /data are ready
 # - ath11k_pci: requests optional firmware-2.bin during probe, which self-deadlocks
 #   single-threaded ueventd for 60s; loaded asynchronously via exec_background in init.alioth.rc
+# - qcom-camss: grabs 14 /dev/video* nodes; blocklist from ueventd so qcom-iris always
+#   registers /dev/video0 and /dev/video1 before qcom-camss loads via modules.load.normal
 blocklist mhi_pci_generic
 blocklist ath11k_pci
+blocklist qcom-camss

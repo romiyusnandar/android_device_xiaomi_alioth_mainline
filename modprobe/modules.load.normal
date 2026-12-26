@@ -1,4 +1,5 @@
 qcom-iris.ko
+qcom-camss.ko
 hci_uart.ko
 mhi_sahara.ko
 mhi_wwan_ctrl.ko
