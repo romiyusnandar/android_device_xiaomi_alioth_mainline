@@ -86,7 +86,6 @@ PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint-service.alioth \
     ApertureOverlayAlioth \
     FrameworkResOverlayAlioth \
-    mediaswcodec.policy.vendor.alioth \
     SettingsOverlayAlioth \
     SystemUIOverlayAlioth
 

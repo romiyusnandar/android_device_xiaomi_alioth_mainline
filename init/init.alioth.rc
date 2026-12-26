@@ -11,7 +11,6 @@ on early-init
 
 # Kernel module loading
 on post-fs
-    mount none /vendor/etc/seccomp_policy/mediaswcodec.alioth.policy /vendor/etc/seccomp_policy/mediaswcodec.policy bind
     exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -s -d /vendor/lib/modules --all=/vendor/etc/modules.load.normal
     trigger start_all_remoteproc
 
