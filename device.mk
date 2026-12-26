@@ -32,11 +32,10 @@ TARGET_RADIO_HAL := mm-radio
 PRODUCT_VENDOR_PROPERTIES += \
     ro.telephony.default_network=26,26
 
-# Sensors (SLPI firmware + hexagonrpcd-root configs staged; defer TARGET_SENSORS_HAL until SLPI sns_registry initializes)
-# TARGET_SENSORS_HAL := mainline
+# Sensors (SLPI via libssc + hexagonrpcd-sdsp; omit sensors/config/ so SLPI
+# loads the pre-parsed persist registry without writing temp.json to read-only HexagonFS)
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,$(DEVICE_PATH)/socinfo/,$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/socinfo/) \
-    $(call find-copy-subdir-files,*,$(DEVICE_PATH)/sensors/config/,$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/config/) \
     $(DEVICE_PATH)/sensors/sns_reg.conf:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/sns_reg.conf
 
 # SoC

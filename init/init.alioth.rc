@@ -18,6 +18,13 @@ on post-fs
     exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -s -d /vendor/lib/modules --all=/vendor/etc/modules.load.normal
     trigger start_all_remoteproc
 
+# SLPI root protection domain listener (required alongside hexagonrpcd-sdsp
+# sensorspd so SM8250 SLPI initializes sns_registry)
+service vendor.hexagonrpcd-sdsp-rootpd /vendor/bin/hexagonrpcd -f /dev/fastrpc-sdsp -d sdsp -R /vendor/etc/hexagonrpcd-root
+    class core
+    user system
+    group system
+
 # SDX55M 5G modem firmware staging and deferred MHI bringup (after /data and tqftpserv are up)
 service vendor.alioth-sdx55m-init /vendor/bin/init.alioth.sdx55m.sh
     user root
