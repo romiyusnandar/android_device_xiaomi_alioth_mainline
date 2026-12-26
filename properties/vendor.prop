@@ -1,3 +1,7 @@
+# Bluetooth & Device naming
+bluetooth.device.default_name=POCO F3
+ro.product.marketname=POCO F3
+
 # Camera (mainline camera provider HAL)
 vendor.camera.device.s5k3t2.rotation=90
 vendor.camera.device.imx582.focal_length=4.71

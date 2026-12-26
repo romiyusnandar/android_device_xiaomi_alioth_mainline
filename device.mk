@@ -88,7 +88,8 @@ PRODUCT_PACKAGES += \
     ApertureOverlayAlioth \
     FrameworkResOverlayAlioth \
     SettingsOverlayAlioth \
-    SystemUIOverlayAlioth
+    SystemUIOverlayAlioth \
+    WifiResOverlayAlioth
 
 # Images
 PRODUCT_BUILD_BOOT_IMAGE := true
