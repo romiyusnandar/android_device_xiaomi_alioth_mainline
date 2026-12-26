@@ -45,9 +45,7 @@ BOARD_KERNEL_CMDLINE := \
     pd_ignore_unused \
     video=efifb:off \
     mem_sleep_default=s2idle \
-    fw_devlink.sync_state=timeout \
-    console=tty0 \
-    fbcon=font:TER16x32
+    fw_devlink.sync_state=timeout
 
 # Bootloader
 BOARD_BOOT_HEADER_VERSION := 3
@@ -80,7 +78,6 @@ TARGET_KERNEL_CONFIG_EXT := \
     kernel/configs/b/android-6.12/android-base.config \
     kernel/mainline/configs/fragments/android-base-conditional/CONFIG_ARM64-y.config \
     kernel/mainline/configs/fragments/common.config \
-    kernel/mainline/configs/fragments/y/fbcon.config \
     kernel/mainline/configs/fragments/n/disable-clang-hardening-features.config \
     kernel/mainline/configs/fragments/n/faster-build-time.config \
     $(DEVICE_PATH)/kconfigs/alioth.config

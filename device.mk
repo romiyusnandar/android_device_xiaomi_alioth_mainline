@@ -9,7 +9,7 @@ DEVICE_PATH := device/xiaomi/alioth_mainline
 AB_OTA_UPDATER := true
 
 # Bringup flags
-TARGET_INITIAL_BRINGUP := true
+TARGET_INITIAL_BRINGUP := false
 TARGET_HAS_VIBRATOR := true
 TARGET_SUPPORTS_SUSPEND ?= false
 
