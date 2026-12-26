@@ -1,5 +1,4 @@
 qcom-iris.ko
-ath11k_pci.ko
 hci_uart.ko
 mhi_sahara.ko
 mhi_wwan_ctrl.ko
