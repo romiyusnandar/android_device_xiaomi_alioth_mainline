@@ -14,5 +14,5 @@ vendor.remoteproc.cdsp.firmware=cdsp.mdt
 
 # Sensors (SLPI via libssc + hexagonrpcd-sdsp + hexagonrpcd-sdsp-rootpd)
 vendor.sensors.backends=libssc,iio
-vendor.sensors.wait_for_sensors=1
+vendor.sensors.wait_for_sensors=5
 vendor.sensors.wait_for_sensors_timeout_ms=30000
