@@ -8,3 +8,6 @@ modalias_handling enabled
 
 # FPC1540 QSEE TrustZone fingerprint sensor
 /dev/fpc_tee              0660   system     system
+
+# SPI IR blaster (ir-spi-led -> /dev/lirc0)
+/dev/lirc0                0660   system     system
