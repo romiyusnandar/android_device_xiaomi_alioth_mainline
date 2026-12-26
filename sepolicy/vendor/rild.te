@@ -1,0 +1,9 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# Connect to D-Bus system bus for ModemManager
+allow rild vendor_dbus_data_file:dir search;
+allow rild vendor_dbus_data_file:sock_file write;
+allow rild vendor_dbus_daemon:unix_stream_socket connectto;

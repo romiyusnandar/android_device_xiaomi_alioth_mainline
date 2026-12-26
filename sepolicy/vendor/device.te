@@ -1,0 +1,8 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+type vendor_fpc_device, dev_type;
+type vendor_persist_block_device, dev_type;
+type vendor_wwan_device, dev_type;

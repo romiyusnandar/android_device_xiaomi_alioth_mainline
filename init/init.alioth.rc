@@ -31,17 +31,11 @@ service vendor.hexagonrpcd-sdsp-rootpd /vendor/bin/hexagonrpcd -f /dev/fastrpc-s
     group system
     disabled
 
-# SDX55M 5G modem firmware staging and deferred MHI bringup (after /data and tqftpserv are up)
-service vendor.alioth-sdx55m-init /vendor/bin/init.alioth.sdx55m.sh
-    user root
-    group root system
-    oneshot
-    disabled
-
 on post-fs-data
     mkdir /data/vendor/fpc 0700 system system
     mkdir /data/vendor/sdx55m 0755 root root
-    start vendor.alioth-sdx55m-init
+    exec u:r:vendor_alioth_sdx55m_init:s0 -- /vendor/bin/init.alioth.sdx55m.sh
+    exec_background u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -s -d /vendor_dlkm/lib/modules mhi_pci_generic
 
 # Mount
 on fs

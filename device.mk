@@ -35,6 +35,10 @@ TARGET_RADIO_HAL := mm-radio
 PRODUCT_VENDOR_PROPERTIES += \
     ro.telephony.default_network=26,26
 
+# Device naming (product-owned property)
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.product.marketname=POCO F3
+
 # Sensors (SLPI via libssc + hexagonrpcd-sdsp; omit sensors/config/ so SLPI
 # loads the pre-parsed persist registry without writing temp.json to read-only HexagonFS)
 PRODUCT_COPY_FILES += \

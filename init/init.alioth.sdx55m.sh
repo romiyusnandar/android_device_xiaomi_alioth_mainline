@@ -28,8 +28,3 @@ chmod 0644 "$STAGE_DIR"/* 2>/dev/null
 if [ -w /sys/bus/pci/devices/0002:01:00.0/power/control ]; then
     echo on > /sys/bus/pci/devices/0002:01:00.0/power/control
 fi
-
-# Load mhi_pci_generic now that /vendor/firmware_mnt, /data/vendor/sdx55m,
-# and tqftpserv (-i 3) are ready. mhi_pci_generic is blocklisted from ueventd
-# autoloading, so this is the sole bind and must not unbind mid-Sahara.
-/vendor/bin/modprobe -d /vendor_dlkm/lib/modules mhi_pci_generic 2>/dev/null || true

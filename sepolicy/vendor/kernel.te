@@ -1,0 +1,8 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+allow kernel firmware_mnt_file:system firmware_load;
+r_dir_file(kernel, vendor_sdx55m_data_file)
+allow kernel vendor_sdx55m_data_file:system firmware_load;
