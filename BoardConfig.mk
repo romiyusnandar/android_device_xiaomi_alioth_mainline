@@ -40,7 +40,6 @@ BOARD_KERNEL_CMDLINE := \
     androidboot.usbcontroller=a600000.usb \
     androidboot.verifiedbootstate=orange \
     androidboot.selinux=permissive \
-    audit=0 \
     clk_ignore_unused \
     pd_ignore_unused \
     video=efifb:off \
