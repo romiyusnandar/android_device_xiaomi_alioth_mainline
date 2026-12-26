@@ -20,15 +20,16 @@ on post-fs
 # on start_all_remoteproc runs first), avoiding init's 5s crash-restart
 # backoff that can wedge SLPI sns_registry and hang sensors HAL at boot.
 on start_all_remoteproc
-    restart vendor.hexagonrpcd-sdsp-rootpd
-    restart vendor.hexagonrpcd-sdsp
+    stop vendor.hexagonrpcd-sdsp
+    start vendor.hexagonrpcd-sdsp-rootpd
+    start vendor.hexagonrpcd-sdsp
 
 # SLPI root protection domain listener (required alongside hexagonrpcd-sdsp
 # sensorspd so SM8250 SLPI initializes sns_registry)
 service vendor.hexagonrpcd-sdsp-rootpd /vendor/bin/hexagonrpcd -f /dev/fastrpc-sdsp -d sdsp -R /vendor/etc/hexagonrpcd-root
-    class core
     user system
     group system
+    disabled
 
 # SDX55M 5G modem firmware staging and deferred MHI bringup (after /data and tqftpserv are up)
 service vendor.alioth-sdx55m-init /vendor/bin/init.alioth.sdx55m.sh
