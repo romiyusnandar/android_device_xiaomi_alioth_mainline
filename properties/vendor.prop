@@ -5,6 +5,7 @@ vendor.camera.device.imx355.focal_length=2.82
 vendor.camera.device.s5k5e9.focal_length=9.42
 
 # Graphics
+vendor.gralloc.ycbcr_420_888_nv12=true
 vendor.hwc.drm.scale_with_gpu=1
 
 # Remoteproc
