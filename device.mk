@@ -40,6 +40,9 @@ PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,$(DEVICE_PATH)/socinfo/,$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/socinfo/) \
     $(DEVICE_PATH)/sensors/sns_reg.conf:$(TARGET_COPY_OUT_VENDOR)/etc/hexagonrpcd-root/sensors/sns_reg.conf
 
+# Audio effects (use custom audio_effects.xml with Dolby Atmos)
+TARGET_AUDIO_EFFECT_HAL_LEGACY_USE_AOSP_DEFAULT_EFFECTS := false
+
 # SoC
 TARGET_QCOM_SOC := sm8250-ac
 
@@ -53,9 +56,23 @@ PRODUCT_AAPT_PREF_CONFIG := xxhdpi
 # Audio
 TARGET_AUDIO_MAINLINE_UCM_PROFILES := sm8250
 PRODUCT_COPY_FILES += \
+    $(DEVICE_PATH)/audio/audio_effects.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects.xml \
     $(DEVICE_PATH)/audio/ucm2/conf.d/sm8250/xiaomi-alioth.conf:$(TARGET_COPY_OUT_VENDOR)/etc/alsa/ucm2/conf.d/sm8250/xiaomi-alioth.conf \
     $(DEVICE_PATH)/audio/ucm2/Xiaomi/Alioth/Alioth.conf:$(TARGET_COPY_OUT_VENDOR)/etc/alsa/ucm2/Xiaomi/Alioth/Alioth.conf \
     $(DEVICE_PATH)/audio/ucm2/Xiaomi/Alioth/HiFi.conf:$(TARGET_COPY_OUT_VENDOR)/etc/alsa/ucm2/Xiaomi/Alioth/HiFi.conf
+
+PRODUCT_PACKAGES += \
+    hwservicemanager \
+    libbundlewrapper \
+    libreverbwrapper \
+    libvisualizer \
+    libdownmix \
+    libldnhncr \
+    libdynproc \
+    libhapticgenerator
+
+# Dolby Atmos
+$(call inherit-product, hardware/dolby/dolby.mk)
 
 # Boot animation
 TARGET_SCREEN_WIDTH := 1080
