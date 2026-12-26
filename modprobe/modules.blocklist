@@ -4,6 +4,8 @@
 #   single-threaded ueventd for 60s; loaded asynchronously via exec_background in init.alioth.rc
 # - qcom-camss: grabs 14 /dev/video* nodes; blocklist from ueventd so qcom-iris always
 #   registers /dev/video0 and /dev/video1 before qcom-camss loads via modules.load.normal
+# - hci_uart: must not probe before /vendor/bt_firmware is mounted in on fs; loaded via modules.load.normal
 blocklist mhi_pci_generic
 blocklist ath11k_pci
 blocklist qcom-camss
+blocklist hci_uart
