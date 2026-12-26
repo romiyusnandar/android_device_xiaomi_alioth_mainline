@@ -97,7 +97,7 @@ PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/firmware/ath11k/QCA6390/hw2.0/board-2.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/ath11k/QCA6390/hw2.0/board-2.bin
 
 PRODUCT_PACKAGES += \
-    alioth_vendor_bt_firmware_mountpoint \
+    vendor_bt_firmware_mountpoint \
     all_symlink_firmware_alioth_bt \
     all_symlink_firmware_alioth_fpc \
     all_symlink_firmware_alioth_sdx55m \

@@ -9,9 +9,3 @@ soong_namespace {
         "hardware/mainline/qcom",
     ],
 }
-
-mkdir {
-    name: "alioth_vendor_bt_firmware_mountpoint",
-    dir: "bt_firmware",
-    vendor: true,
-}
