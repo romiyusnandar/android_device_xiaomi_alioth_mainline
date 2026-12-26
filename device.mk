@@ -71,7 +71,8 @@ PRODUCT_PACKAGES += \
     libdynproc \
     libhapticgenerator
 
-# Dolby Atmos
+# Dolby Atmos (prebuilt blobs are 4KB-aligned; device uses 4KB kernel pages)
+PRODUCT_CHECK_PREBUILT_MAX_PAGE_SIZE := false
 $(call inherit-product, hardware/dolby/dolby.mk)
 
 # Boot animation
