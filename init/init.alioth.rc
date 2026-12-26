@@ -12,6 +12,7 @@ on early-init
 # Kernel module loading
 on post-fs
     exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -s -d /vendor/lib/modules --all=/vendor/etc/modules.load.normal
+    exec_background u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -s -d /vendor/lib/modules ath11k_pci
     trigger start_all_remoteproc
 
 # Restart SLPI hexagonrpcd listeners immediately after start_remoteproc.sh

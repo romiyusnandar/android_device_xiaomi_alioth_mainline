@@ -1,2 +1,6 @@
-# Blocklist modules that must not auto-load before /vendor/firmware_mnt & /data are ready
+# Blocklist modules that must not auto-load in ueventd:
+# - mhi_pci_generic: must not auto-load before /vendor/firmware_mnt & /data are ready
+# - ath11k_pci: requests optional firmware-2.bin during probe, which self-deadlocks
+#   single-threaded ueventd for 60s; loaded asynchronously via exec_background in init.alioth.rc
 blocklist mhi_pci_generic
+blocklist ath11k_pci
